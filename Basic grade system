@@ -3,13 +3,47 @@ score=float(input("YOUR SCORE HERE"))
 if score < 0 or score > 100:
     print("Invalid score")
 else:
-    if score>= 90:
-      print("GRADE A")
-    elif score>= 80:
-      print("GRADE B")
-    elif score>= 70:
-      print("GRADE C")
-    elif score>= 60:
-      print("GRADE D")
+    # A range
+    if score >= 97:
+        grade = "A+"
+    elif score >= 93:
+        grade = "A"
+    elif score >= 90:
+        grade = "A-"
+
+    # B range
+    elif score >= 87:
+        grade = "B+"
+    elif score >= 83:
+        grade = "B"
+    elif score >= 80:
+        grade = "B-"
+
+    # C range
+    elif score >= 77:
+        grade = "C+"
+    elif score >= 73:
+        grade = "C"
+    elif score >= 70:
+        grade = "C-"
+
+    # D range
+    elif score >= 67:
+        grade = "D+"
+    elif score >= 63:
+        grade = "D"
+    elif score >= 60:
+        grade = "D-"
+
     else:
-      print("GRADE F")
+        grade = "F"
+
+    # Pass / Fail
+    if score >= 60:
+        status = "PASS"
+    else:
+        status = "FAIL"
+
+    print("\nYour score:", score)
+    print("Your grade:", grade)
+    print("Status:", status)
